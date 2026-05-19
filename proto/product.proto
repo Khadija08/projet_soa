@@ -1,16 +1,40 @@
 syntax = "proto3";
 
+package product;
+
 service ProductService {
-  rpc GetProduct (ProductRequest) returns (ProductResponse);
+  rpc CreateProduct (ProductRequest) returns (ProductResponse);
+  rpc GetProducts (Empty) returns (ProductList);
+  rpc GetProduct (GetProductRequest) returns (ProductResponse);
+  rpc UpdateStock (StockRequest) returns (ProductResponse);
+}
+
+message Empty {}
+
+message GetProductRequest {
+  string id = 1;
 }
 
 message ProductRequest {
-  string id = 1;
+  string name = 1;
+  string description = 2;
+  double price = 3;
+  int32 stock = 4;
+}
+
+message StockRequest {
+  int32 id = 1;
+  int32 stock = 2;
 }
 
 message ProductResponse {
-  string id = 1;
+  int32 id = 1;
   string name = 2;
-  float price = 3;
-  int32 stock = 4;
+  string description = 3;
+  double price = 4;
+  int32 stock = 5;
+}
+
+message ProductList {
+  repeated ProductResponse products = 1;
 }

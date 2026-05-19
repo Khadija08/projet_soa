@@ -19,5 +19,8 @@
   "bugs": {
     "url": "https://github.com/Khadija08/projet_soa/issues"
   },
-  "homepage": "https://github.com/Khadija08/projet_soa#readme"
+  "homepage": "https://github.com/Khadija08/projet_soa#readme",
+  "dependencies": {
+    "graphql": "^15.10.2"
+  }
 }

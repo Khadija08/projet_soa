@@ -85,6 +85,7 @@
     "is-number": "^7.0.0",
     "is-promise": "^4.0.0",
     "isexe": "^4.0.0",
+    "kafkajs": "^2.2.4",
     "lodash.camelcase": "^4.3.0",
     "long": "^5.3.2",
     "math-intrinsics": "^1.1.0",
@@ -173,7 +174,6 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js",
     "dev": "nodemon server.js"
-
   },
   "keywords": [],
   "author": "",
