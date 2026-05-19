@@ -1,0 +1,23 @@
+{
+  "name": "projet-soa",
+  "version": "1.0.0",
+  "description": "Projet microservices en Node.js avec API Gateway, REST, GraphQL, gRPC et Kafka.",
+  "main": "database.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Khadija08/projet_soa.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Khadija08/projet_soa/issues"
+  },
+  "homepage": "https://github.com/Khadija08/projet_soa#readme"
+}
